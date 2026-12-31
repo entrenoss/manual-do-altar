@@ -1,0 +1,28 @@
+/* Só o que o manual tem a mais; o resto está em cha-de-panela.css */
+nav div{width:220px;max-height:calc(100dvh - 80px);overflow-y:auto}
+[open]>div a:nth-child(n+5){animation-delay:.25s}
+h2 img{object-fit:contain}
+.altar{margin-top:1%}
+header{padding-bottom:20px}
+.desenho{max-height:230px;object-fit:contain}
+
+h3{margin:44px 0 18px;font-size:24px}
+.pessoas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px;margin:0;padding:0;list-style:none}
+.pessoas li:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 9px)}
+.pessoas b{display:block;margin-top:10px;font-size:22px;font-weight:400;line-height:1.2}
+.foto{position:relative;display:block;aspect-ratio:4/5;border:1.5px solid var(--cor);border-radius:12px;background:url(assets/manual/retrato.svg) 50% 100%/100% no-repeat;overflow:hidden}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.falta{padding:20px;border:1.5px dashed var(--cor);border-radius:12px}
+.falta b{display:block;font-size:22px;font-weight:400}
+
+.roteiro{max-width:330px;margin:26px auto 34px;padding:0;list-style:none}
+.roteiro li{display:grid;grid-template-columns:70px 84px 1fr;align-items:center;gap:16px;padding:16px 0;text-align:left;font-size:21px}
+.roteiro li+li{border-top:1.5px solid var(--cor)}
+.roteiro time{font-size:24px}
+.roteiro img{width:84px;height:84px;object-fit:contain}
+
+[src$="telefone.svg"],[src$="relogio.svg"]{animation:tocar 3s ease-in-out infinite}
+[src$="guarda-chuva.svg"]{transform-origin:50% 0;animation:balancar 2s ease-in-out infinite alternate}
+[src$="aliancas.svg"],[src$="pombas-azul.svg"],[src$="camera.svg"]{animation:voar 2.2s ease-in-out infinite alternate}
+@keyframes tocar{0%,70%,100%{rotate:0deg}74%,82%,90%{rotate:-4deg}78%,86%,94%{rotate:4deg}}
